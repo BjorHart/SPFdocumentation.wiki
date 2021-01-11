@@ -10,7 +10,7 @@ ApiService
 ├── ApiLayer
 │   └── __pycache__
 ├── BuisnessLayer
-│   ├── __Modules__
+│   ├── <b>Modules<b>
 │   │   ├── BayesianInference
 │   │   │   └── __pycache__
 │   │   ├── ModelCalibration
