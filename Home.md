@@ -38,5 +38,3 @@ ApiService
 │       └── __pycache__
 ├── templates
 └── tests
-`sdfd`
-```
